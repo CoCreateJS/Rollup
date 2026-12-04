@@ -1,3 +1,13 @@
+# [3.0.0](https://github.com/CoCreateJS/Rollup/compare/v2.0.0...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([d0698a3](https://github.com/CoCreateJS/Rollup/commit/d0698a333d7b6a6c01e12f706a62df74307a3160))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 # [2.0.0](https://github.com/CoCreateJS/Rollup/compare/v1.2.2...v2.0.0) (2026-11-02)
 
 
