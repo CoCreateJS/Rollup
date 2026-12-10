@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/Rollup/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([5e73271](https://github.com/CoCreateJS/Rollup/commit/5e732710a7dcb98d4e9e8bbfb99cdb518a9d5532))
+
 # [3.0.0](https://github.com/CoCreateJS/Rollup/compare/v2.0.0...v3.0.0) (2026-12-04)
 
 
