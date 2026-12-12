@@ -41,7 +41,7 @@
   },
   "main": "./src/index.js",
   "devDependencies": {
-    "@cocreate/webpack": "^3.0.1"
+    "@cocreate/webpack": "^3.0.2"
   },
   "allowScripts": {
     "@cocreate/webpack@1.4.3": true
